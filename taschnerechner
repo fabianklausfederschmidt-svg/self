@@ -1,0 +1,18 @@
+item="Arda Saatci Nudel Rezepte"
+print(item)
+zutaten="Nudeln, Magerquark, Pesto,Hünchen,hünchen allrounder gewürz"
+print(zutaten)
+schritt1="1.Nudeln kochen und Hänchen  mit dem Hünchen allrounder gewürz würzen"
+print(schritt1)
+schritt2="2.Hünnchen klein schneiden und in der Pfanne anbraten"
+print(schritt2)
+schritt3="3.Hünchen und Nudeln mischen"
+print(schritt3)
+schritt4="4.Magerquark und Pesto müschen für 3 Esslöfel Magerquark 1 Teelöffel Pesto"
+print(schritt4)
+schritt5="5.Alles zusammen mischen und wer will kannn noch etwas Käse Hinzufügn"
+print(schritt5)
+schritt6="6.Servieren"
+print(schritt6)
+Kosten="Pesto Gut und Günstig 99Cent, Magerquark 1,19euro, Bio Hünchen 9,99euro, Nudeln Penne 0,99euro"
+print(Kosten)
